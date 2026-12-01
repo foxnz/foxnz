@@ -6,6 +6,8 @@ I'm finishing a PhD in Mechatronics Engineering at the University of Auckland, a
 
 ### 🔨 What I've been building
 
+- **[JobSquirrel](https://jobsquirrel.nz)**: a desktop app for Mac, Windows and Linux, with a Chrome extension, that saves job ads in one click into a local job library.
+- **[Sticky Frog](https://foxnz.github.io/stickyfrog/)**: a sticky-note focus app for iPhone, iPad and Mac (Swift, SwiftUI, iCloud sync). In TestFlight beta.
 - **Real-time weld quality inspection** (PhD research): a computer vision system that grades welds from live video and fuses sensor data to catch faults a camera alone misses. Tested on active assembly lines.
 - **LLM and agent workflows** in industry: RAG pipelines, agent workflows and evaluation against real client data, most recently as an AI engineer intern at Agentic AI.
 - **[Markdown Bilingual Preview](https://github.com/foxnz/md-bilingual-preview)**: a VS Code extension that shows Markdown and its AI translation side by side.
