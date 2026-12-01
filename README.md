@@ -2,7 +2,7 @@
 
 I'm an AI engineer in Auckland, New Zealand. I build LLM and RAG applications, agent workflows and real-time computer vision systems, and I care about checking that their output is actually right.
 
-I'm finishing a PhD in Mechatronics Engineering at the University of Auckland, and I'm open to AI engineering roles in New Zealand from **February 2027**.
+I'm finishing a PhD in Mechatronics Engineering at the University of Auckland, and I'm open to engineering roles in New Zealand.
 
 ### 🔨 What I've been building
 
