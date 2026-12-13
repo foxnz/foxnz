@@ -9,7 +9,7 @@
   <a href="mailto:itsmingmingzhang@gmail.com"><b>Email</b></a>
 </p>
 
-I take products from the first spec to release: desktop and Apple-platform apps with automated tests and CI/CD, LLM and agent workflows, and computer vision that runs on live production lines. I'm finishing a PhD in Mechatronics Engineering at the University of Auckland and I'm open to software and AI engineering roles in New Zealand.
+I take products from the first spec to release: desktop and Apple-platform apps with automated tests and CI/CD, LLM and agent workflows, and real-time computer vision built with industry partners. I'm finishing a PhD in Mechatronics Engineering at the University of Auckland and I'm open to software and AI engineering roles in New Zealand.
 
 ## Featured work
 
@@ -48,8 +48,8 @@ Most of this code lives in private repositories, so each project links to its pu
 
 **Also**
 
-- **Real-time weld quality inspection** (PhD research): classifies weld quality from live video, fused with sensor readings to catch faults a camera alone misses. Tested on active assembly lines.
-- **LLM and agent workflows** at Agentic AI: RAG pipelines, agent workflows and a Xero integration for Flynn, an AI digital worker for accounting practices, evaluated against real client data.
+- **Real-time weld quality inspection** (PhD research): classifies weld quality from live video, fused with sensor readings to catch faults a camera alone misses. Built with industry partners.
+- **Customer data and LLM agents** at Agentic AI, for Flynn, an AI digital worker for accounting practices: integrated Grafana, Attio, Google Calendar, Jira and Ticketly data into one view of each customer's onboarding, built an LLM agent that automates product documentation updates, and evaluated and refined the RAG chatbot on the company website.
 - **Watch Party** (co-built): peer-to-peer watch-together app in Rust on [iroh](https://github.com/n0-computer/iroh). I built the libmpv/GTK player, the streaming protocol and the playback sync.
 - **[Markdown Bilingual Preview](https://github.com/foxnz/md-bilingual-preview)**: a VS Code extension that shows Markdown and its AI translation side by side.
 
