@@ -6,20 +6,10 @@
 <p align="center">
   <a href="https://foxnz.github.io"><b>Website</b></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/mingming-zhangg/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="mailto:itsmingmingzhang@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
-  <a href="https://scholar.google.com/citations?user=Jl15kNsAAAAJ"><b>Google Scholar</b></a>
+  <a href="mailto:itsmingmingzhang@gmail.com"><b>Email</b></a>
 </p>
 
 I take products from the first spec to release: desktop and Apple-platform apps with automated tests and CI/CD, LLM and agent workflows, and computer vision that runs on live production lines. I'm finishing a PhD in Mechatronics Engineering at the University of Auckland and I'm open to software and AI engineering roles in New Zealand.
-
-<table>
-  <tr>
-    <td align="center" width="25%"><h3>4 apps</h3>2 released,<br>2 on the way</td>
-    <td align="center" width="25%"><h3>3 years</h3>real-time computer vision<br>with industry partners</td>
-    <td align="center" width="25%"><h3>3 papers</h3>peer-reviewed,<br>plus a patent</td>
-    <td align="center" width="25%"><h3>2nd</h3>NASA Space Apps<br>Auckland 2025</td>
-  </tr>
-</table>
 
 ## Featured work
 
@@ -73,7 +63,7 @@ Most of this code lives in private repositories, so each project links to its pu
 | Co-founder | Circuit Intelligence, Auckland | 2024 to 2025 |
 | Research Assistant | Shenzhen Institutes of Advanced Technology, CAS | 2019 to 2020 |
 
-Before New Zealand: a Master's in Computer Science on intelligent optimisation (three peer-reviewed papers and a patent), and a Bachelor's in Software Engineering with ACM-ICPC contest awards.
+Before New Zealand: a Master's in Computer Science on intelligent optimisation, and a Bachelor's in Software Engineering with ACM-ICPC contest awards.
 
 ## Tools I use
 
